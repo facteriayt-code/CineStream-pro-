@@ -1,0 +1,8 @@
+{
+  "name": "CineStream Pro",
+  "description": "A high-end Netflix-inspired movie streaming platform featuring community uploads, personalized AI recommendations, and offline downloads.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
